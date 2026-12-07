@@ -1733,6 +1733,22 @@
       "technique": "data",
       "about": "The Albuquerque metro from the Sandia crest to the West Mesa volcanoes, rendered from OpenStreetMap and elevation data, with an overlay of parishes, Mass times, trails and public land.",
       "tags": ["searchable"]
+    },
+    {
+      "id": "tiny-chicago",
+      "name": "tiny chicago",
+      "url": "https://tinychicago.com/",
+      "place": "Chicago",
+      "country": "United States",
+      "lat": 41.882,
+      "lon": -87.627,
+      "by": "Pranav Karra",
+      "byUrl": "https://pranavkarra.me/",
+      "launched": "2026-11-25",
+      "technique": "ai",
+      "status": "wip",
+      "about": "Downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map, with place search and animated landmarks. More of the city is still being added.",
+      "tags": ["searchable"]
     }
   ]
 }
