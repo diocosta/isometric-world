@@ -1733,6 +1733,22 @@
       "technique": "data",
       "about": "The Albuquerque metro from the Sandia crest to the West Mesa volcanoes, rendered from OpenStreetMap and elevation data, with an overlay of parishes, Mass times, trails and public land.",
       "tags": ["searchable"]
+    },
+    {
+      "id": "tiny-oslo",
+      "name": "Tiny Oslo",
+      "url": "https://tinyoslo.com/",
+      "place": "Oslo",
+      "country": "Norway",
+      "lat": 59.914,
+      "lon": 10.752,
+      "by": "Magnus Hamrin",
+      "byUrl": "https://github.com/magnushamrin",
+      "launched": "2026-12",
+      "technique": "3d",
+      "status": "wip",
+      "about": "A detailed interactive isometric map of Oslo built from real Norwegian map data. Explore recognizable landmarks, neighbourhoods, streets and parks, open building cards, and fly over the city as a gull.",
+      "tags": ["interactive", "playable", "Norway"]
     }
   ]
 }
