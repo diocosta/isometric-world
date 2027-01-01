@@ -1733,6 +1733,21 @@
       "technique": "data",
       "about": "The Albuquerque metro from the Sandia crest to the West Mesa volcanoes, rendered from OpenStreetMap and elevation data, with an overlay of parishes, Mass times, trails and public land.",
       "tags": ["searchable"]
+    },
+    {
+      "id": "isometric-ankara-omcoskun",
+      "name": "Isometric Ankara",
+      "url": "https://isometricankara.com/",
+      "place": "Ankara",
+      "country": "Türkiye",
+      "lat": 39.9208,
+      "lon": 32.8541,
+      "by": "Ömer Mert Coşkun",
+      "byUrl": "https://omcoskun.com/",
+      "launched": "2026-12-30",
+      "technique": "ai",
+      "about": "Central Ankara as one painted isometric map built on OpenStreetMap data, from Anıtkabir to Kızılay, with a search, postcards and a little plane to fly over the city.",
+      "tags": ["searchable"]
     }
   ]
 }
